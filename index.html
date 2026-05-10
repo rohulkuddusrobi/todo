@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="todo-card" aria-labelledby="app-title">
+        <div class="hero">
+          <p class="eyebrow">Daily focus</p>
+          <h1 id="app-title">Todo List</h1>
+          <p class="subtitle">Capture tasks, mark them done, and keep your list in sync across refreshes.</p>
+        </div>
+
+        <form class="todo-form" id="todo-form">
+          <input id="todo-input" type="text" maxlength="80" placeholder="Add a new task..." autocomplete="off" aria-label="Todo task" />
+          <button type="submit">Add</button>
+        </form>
+
+        <div class="toolbar">
+          <span id="task-count">0 tasks</span>
+          <button type="button" class="ghost-button" id="clear-completed">Clear completed</button>
+        </div>
+
+        <ul class="todo-list" id="todo-list" aria-live="polite"></ul>
+
+        <p class="empty-state" id="empty-state">No tasks yet. Add your first one above.</p>
+      </section>
+    </main>
+  </body>
+</html>
